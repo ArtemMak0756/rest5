@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+  <title>RestCas5 – Restauracja i strefa kasynowej rozrywki w centrum Krakowa</title>
+  <link rel="stylesheet" href="./css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="./images/main-logo.png">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <header class="site-header">
+    <div class="container header__wrap">
+
+      <div class="header__logo">
+      <span class="logo__icon">
+        <img src="./images/main-logo.png" alt="">
+      </span>
+        <span class="logo__text">RestCas</span>
+      </div>
+
+      <nav class="header__nav">
+        <a href="#contact" class="nav__link">Kontakt</a>
+        <a href="index.html" class="nav__link">Strona Główna</a>
+        <a href="privacy.html" class="nav__link">Polityka prywatności</a>
+        <a href="cookie.html" class="nav__link">Polityka plików cookie</a>
+      </nav>
+
+      <button class="burger" id="burgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav__close" id="mobileClose">×</button>
+
+        <a href="#contact" class="mobile-nav__link">Kontakt</a>
+        <a href="index.html" class="mobile-nav__link">Strona Główna</a>
+        <a href="privacy.html" class="mobile-nav__link">Polityka prywatności</a>
+        <a href="cookie.html" class="mobile-nav__link">Polityka plików cookie</a>
+      </nav>
+
+      <div class="mobile-nav__overlay" id="mobileOverlay"></div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content container">
+
+        <h1 class="hero__title">
+          RestCas – Restauracja i Kasyno w Krakowie: Smaczne Jedzenie i Spokojna Rozrywka w Jednym Miejscu
+        </h1>
+
+        <p class="hero__subtitle">
+          Zapraszamy do miejsca, w którym dobre jedzenie łączy się z lekką atmosferą kasyno – bez pośpiechu i formalności. RestCas to przyjazna przestrzeń na wspólne spotkania, rodzinny obiad czy spokojny wieczór z odrobiną rozrywki kasynowej.
+        </p>
+
+        <div class="hero__line"></div>
+
+        <div class="hero__actions">
+          <a href="#contact" class="hero__btn">Kontakt</a>
+        </div>
+
+      </div>
+    </section>
+    <section class="experience">
+      <div class="container experience__container">
+        <div class="experience__text">
+          <h2 class="experience__title">
+            RestCas – Restauracja i Kasyno w Krakowie
+          </h2>
+          <p class="experience__subtitle">
+            Zapraszamy do miejsca w centrum Krakowa, gdzie dobre jedzenie spotyka się z luźną atmosferą kasyno. RestCas to przestrzeń stworzona do spokojnych rozmów, wspólnych posiłków i chwili relaksu z lekką rozrywką kasynową.
+          </p>
+        </div>
+
+        <div class="experience__grid">
+
+          <div class="experience__card">
+            <div class="card__image">
+              <img src="./images/exp-1.png" alt="Różnorodne smaki">
+            </div>
+            <h3 class="card__title">Bogactwo Smaków</h3>
+            <p class="card__text">
+              Nasze dania przygotowujemy ze świeżych składników, tak aby każdy mógł znaleźć coś dla siebie — niezależnie od tego, czy przyszedł do restauracji, czy odwiedza kasyno w ramach relaksu.
+            </p>
+          </div>
+
+          <div class="experience__card">
+            <div class="card__image">
+              <img src="./images/exp-2.png" alt="Przyjemna atmosfera">
+            </div>
+            <h3 class="card__title">Przyjemny Klimat</h3>
+            <p class="card__text">
+              Zadbaliśmy o ciepłe światło i komfortowe wnętrze, aby każdy czuł się swobodnie — zarówno podczas posiłku, jak i w części kasyno, gdzie można po prostu miło spędzić czas.
+            </p>
+          </div>
+
+          <div class="experience__card">
+            <div class="card__image">
+              <img src="./images/exp-3.png" alt="Strefa gier">
+            </div>
+            <h3 class="card__title">Strefa Gier</h3>
+            <p class="card__text">
+              Nasza niewielka strefa gier kasyno oferuje lekką zabawę — idealną na krótką rundę ze znajomymi albo spokojny wieczór przy ulubionym stole.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="offers">
+      <div class="container">
+
+        <h2 class="offers__title">
+          RestCas – Restauracja i Kasyno w Krakowie: Dobre Jedzenie i Miła Zabawa w Jednym Miejscu
+        </h2>
+
+        <div class="offers__wrapper">
+
+          <button class="offers__nav offers__nav--left">←</button>
+          <button class="offers__nav offers__nav--right">→</button>
+
+          <div class="offers__scroll">
+
+            <div class="offer">
+              <img src="./images/offer-1.webp" class="offer__img" alt="">
+              <div class="offer__content">
+                <h3 class="offer__name">Bogate Menu:</h3>
+                <p>
+                  Nasza karta powstała z połączenia różnych kuchni i świeżych składników. To proste, smaczne propozycje,
+                  idealne zarówno na szybki posiłek, jak i spokojny wieczór po wizycie w kasyno lub restauracji.
+                </p>
+              </div>
+            </div>
+
+            <div class="offer">
+              <img src="./images/offer-2.webp" class="offer__img" alt="">
+              <div class="offer__content">
+                <h3 class="offer__name">Oferty Specjalne:</h3>
+                <p>
+                  Regularnie przygotowujemy zestawy, promocje i luźne propozycje na spotkania oraz kolacje.
+                  To dobry wybór także wtedy, gdy planujesz wizytę w kasyno i chcesz zacząć wieczór w spokojniejszym klimacie.
+                </p>
+              </div>
+            </div>
+
+            <div class="offer">
+              <img src="./images/offer-3.webp" class="offer__img" alt="">
+              <div class="offer__content">
+                <h3 class="offer__name">Nowości i Sezonowość:</h3>
+                <p>
+                  Na bieżąco dodajemy nowe dania i sezonowe smaki. Warto zaglądać do nas online — regularnie pojawiają się
+                  aktualne propozycje, wydarzenia i informacje związane zarówno z restauracją, jak i kasyno.
+                </p>
+              </div>
+            </div>
+
+            <div class="offer">
+              <img src="./images/offer-4.webp" class="offer__img" alt="">
+              <div class="offer__content">
+                <h3 class="offer__name">Smak i Relaks w Jednym Miejscu:</h3>
+                <p>
+                  RestCas to spokojne miejsce na posiłek, odpoczynek i lekką zabawę kasynową. Można tu na luzie porozmawiać,
+                  zjeść coś dobrego i spędzić przyjemny wieczór niezależnie od planów.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="info-grid">
+      <div class="container">
+
+        <h2 class="info-grid__title">
+          Restauracja i Kasyno w Krakowie – Miejsce na Spokojny Wypoczynek i Dobry Czas
+        </h2>
+
+        <div class="info-grid__subtitle">
+          RestCas łączy dobrą kuchnię i swobodną atmosferę — to miejsce na spotkania, relaks i spokojny wieczór w centrum miasta.
+        </div>
+
+        <div class="info-grid__wrapper">
+
+          <div class="info-card">
+            <h3>Kulinarne Smaki</h3>
+            <p>
+              Nasze dania powstają ze świeżych składników i prostych pomysłów, które sprawdzają się na co dzień —
+              idealne na szybki posiłek lub spokojne spotkanie.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Strefa Rozrywki</h3>
+            <p>
+              Oferujemy miejsce, w którym można spędzić czas ze znajomymi przy lekkiej zabawie —
+              bez presji, w luźnym klimacie kasyno.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Przytulne Wnętrze</h3>
+            <p>
+              Zadbaliśmy o ciepłe światło i wygodne wnętrze, aby każdy gość czuł się komfortowo i mógł po prostu odpocząć.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Zgrany Zespół</h3>
+            <p>
+              Nasza obsługa dba o przyjazną atmosferę i stara się, by każdy czuł się swobodnie
+              od pierwszej chwili.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Spotkania i Wydarzenia</h3>
+            <p>
+              Organizujemy małe wydarzenia i rodzinne spotkania, dopasowując menu i klimat do potrzeb gości.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Dobra Lokalizacja</h3>
+            <p>
+              Jesteśmy w centrum Krakowa, dzięki czemu łatwo do nas trafić i wygodnie zaplanować cały wieczór —
+              również jeśli planujesz chwilę rozrywki kasynowej.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Proste Promocje</h3>
+            <p>
+              Wprowadzamy lekkie, przystępne promocje, które sprawiają, że wizyta u nas jest jeszcze przyjemniejsza.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Rezerwacje Online</h3>
+            <p>
+              Stolik można zarezerwować szybko i wygodnie — bez formalności i zbędnego czekania.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>Wsparcie i Kontakt</h3>
+            <p>
+              Jeśli masz pytania, po prostu napisz lub zadzwoń. Z przyjemnością pomożemy i udzielimy informacji.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section id="opinie" class="reviews">
+      <div class="container">
+
+        <h2 class="reviews__title">Opinie Klientów</h2>
+        <p class="reviews__subtitle">
+          Krótkie opinie naszych gości najlepiej pokazują, jak spędza się u nas czas — przy jedzeniu, rozmowach
+          i w spokojnej części związanej z kasyno.
+        </p>
+
+        <div class="reviews__grid">
+
+          <div class="review-card">
+            <p>
+              „Bardzo przyjemne miejsce. Smaczne jedzenie, sympatyczna obsługa i swobodna atmosfera.
+              Wieczór minął nam naprawdę miło — na pewno wrócimy.”
+            </p>
+          </div>
+
+          <div class="review-card">
+            <p>
+              „Świetny klimat na spotkania. Można zjeść coś dobrego, porozmawiać
+              i po prostu spędzić czas w luźny sposób. Wszystko podane estetycznie.”
+            </p>
+          </div>
+
+          <div class="review-card">
+            <p>
+              „Byliśmy ze znajomymi i bawiliśmy się bardzo dobrze. Jedzenie świeże i smaczne,
+              a całość tworzy fajną atmosferę na spokojny wieczór.”
+            </p>
+          </div>
+
+          <div class="review-card">
+            <p>
+              „Przytulne wnętrze, dobre potrawy i miła atmosfera.
+              To jedno z tych miejsc, do których chce się wracać na luzie.”
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="container contact__wrap">
+
+        <div class="contact__info">
+          <h2 class="contact__title">Dołącz do Klubu RestCas!</h2>
+          <p class="contact__subtitle">
+            Jeśli chcesz otrzymywać krótkie informacje o nowościach, wydarzeniach i tym,
+            co dzieje się w naszej restauracji oraz w lekkiej strefie kasyno — zostaw nam swoje dane.
+            Co jakiś czas wyślemy spokojną, praktyczną wiadomość z najważniejszymi aktualnościami.
+          </p>
+
+          <div class="contact__list">
+            <div class="contact__item">📞 +48 123 456 7890</div>
+            <div class="contact__item">✉️ info@RestCas.com</div>
+          </div>
+        </div>
+
+        <form class="contact__form">
+          <input type="text" class="contact__input" placeholder="Imię" required />
+          <input type="email" class="contact__input" placeholder="Email" required />
+          <input type="text" class="contact__input" placeholder="Numer telefonu" required />
+          <textarea class="contact__textarea" placeholder="Wiadomość" required></textarea>
+
+          <button type="submit" class="contact__btn">ZAREJESTRUJ SIĘ TERAZ</button>
+        </form>
+
+      </div>
+
+      <div class="form-popup" id="formPopup">
+        <div class="form-popup__window">
+          <h3>Dziękujemy!</h3>
+          <p>Formularz został wysłany. Wkrótce się odezwiemy.</p>
+          <button id="formPopupClose" class="form-popup__btn">Zamknij</button>
+        </div>
+      </div>
+
+    </section>
+    <section id="FAQ" class="faq">
+      <div class="container">
+
+        <h2 class="faq__title">Najczęściej Zadawane Pytania</h2>
+        <p class="faq__subtitle">
+          Zebraliśmy krótkie odpowiedzi na pytania, które najczęściej pojawiają się u naszych gości —
+          zarówno dotyczące restauracji, jak i spokojnej strefy kasyno.
+        </p>
+
+        <div class="faq__wrapper">
+
+          <div class="faq-card">
+            <div class="faq-card__header">
+              <h3 class="faq-card__question">Jak mogę zarezerwować stolik w RestCas?</h3>
+              <span class="faq-card__icon">+</span>
+            </div>
+            <div class="faq-card__answer">
+              Rezerwację można zrobić telefonicznie, online lub po prostu na miejscu —
+              wybierz sposób, który jest dla Ciebie najwygodniejszy.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-card__header">
+              <h3 class="faq-card__question">Czy oferujecie dania wegetariańskie i wegańskie?</h3>
+              <span class="faq-card__icon">+</span>
+            </div>
+            <div class="faq-card__answer">
+              Tak, w menu mamy różnorodne dania roślinne przygotowywane ze świeżych, prostych składników.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-card__header">
+              <h3 class="faq-card__question">Czy mogę zorganizować u Was wydarzenie?</h3>
+              <span class="faq-card__icon">+</span>
+            </div>
+            <div class="faq-card__answer">
+              Oczywiście — pomagamy w organizacji mniejszych spotkań i wydarzeń,
+              a menu oraz szczegóły dopasowujemy do potrzeb gości.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-card__header">
+              <h3 class="faq-card__question">Czy wejście do kasyna jest płatne?</h3>
+              <span class="faq-card__icon">+</span>
+            </div>
+            <div class="faq-card__answer">
+              Wejście do kasyno jest bezpłatne dla osób pełnoletnich. Wystarczy okazać dokument tożsamości.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <div class="footer__col">
+          <h3 class="footer__title">RestCas</h3>
+          <p class="footer__text">
+            Restauracja i kasyno w Krakowie — spokojne miejsce, w którym dobre jedzenie łączy się z luźną, przyjemną formą spędzania czasu.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Nawigacja</h4>
+          <nav class="footer__nav">
+            <a href="index.html" class="footer__link">Strona Główna</a>
+            <a href="#FAQ" class="footer__link">FAQ</a>
+            <a href="#opinie" class="footer__link">Opinie</a>
+            <a href="#contact" class="footer__link">Kontakt</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Kontakt</h4>
+          <div class="footer__contacts">
+            <p>📍 Kraków, Polska</p>
+            <p>📞 +48 123 456 789</p>
+            <p>✉️ info@RestCas.com</p>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Informacja</h4>
+          <div class="footer__socials">
+            <a href="cookie.html" class="footer__social-link">Polityka plików cookie</a>
+            <a href="privacy.html" class="footer__social-link">Polityka Prywatności</a>
+            <a href="terms.html" class="footer__social-link">Regulamin</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__copy">© 2025 RestCas. Wszystkie prawa zastrzeżone.</div>
+      </div>
+
+    </div>
+  </footer>
+</div>
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner__text">
+    <strong>Ta strona korzysta z plików cookie.</strong>
+    <p>
+      Pliki cookie wspierają prawidłowe działanie witryny, zapamiętują podstawowe ustawienia
+      oraz umożliwiają analizę anonimowych statystyk — także tych związanych z częścią kasyno.
+    </p>
+  </div>
+
+  <div class="cookie-banner__btns">
+    <button id="cookieDecline" class="cookie-btn cookie-btn--secondary">Odrzuć</button>
+    <button id="cookieAccept" class="cookie-btn cookie-btn--primary">Zaakceptuj</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>

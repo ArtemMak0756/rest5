@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>RestCas5 – Restauracja i strefa kasynowej rozrywki w centrum Krakowa</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header__wrap">
+    <div class="header__logo">
+      <span class="logo__icon">
+        <img src="./images/main-logo.png" alt="">
+      </span>
+      <span class="logo__text">RestCas</span>
+    </div>
+    <nav class="header__nav">
+      <a href="index.html#contact" class="nav__link">Kontakt</a>
+      <a href="index.html" class="nav__link">Strona Główna</a>
+      <a href="privacy.html" class="nav__link">Polityka prywatności</a>
+      <a href="cookie.html" class="nav__link">Polityka plików cookie</a>
+    </nav>
+
+    <button class="burger" id="burgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-nav" id="mobileNav">
+      <button class="mobile-nav__close" id="mobileClose">×</button>
+
+      <a href="index.html#contact" class="nav__link">Kontakt</a>
+      <a href="index.html" class="nav__link">Strona Główna</a>
+      <a href="privacy.html" class="nav__link">Polityka prywatności</a>
+      <a href="cookie.html" class="nav__link">Polityka plików cookie</a>
+    </nav>
+
+    <div class="mobile-nav__overlay" id="mobileOverlay"></div>
+
+  </div>
+</header>
+<main>
+  <div class="policy">
+    <div class="policy__container">
+      <h2 class="policy__title">Pliki Cookie – Informacje i Zasady</h2>
+
+      <div class="policy__section">
+        <h3>1. Czym są pliki cookie?</h3>
+        <p>
+          Podobnie jak większość współczesnych stron internetowych, także nasz serwis korzysta z plików cookie —
+          niewielkich danych zapisywanych na urządzeniu użytkownika. Dzięki nim strona może działać stabilniej,
+          szybciej oraz w sposób dopasowany do Twoich ustawień. W tej części opisujemy, jakie informacje mogą
+          być zbierane, w jakim celu je wykorzystujemy oraz dlaczego część z nich jest niezbędna. Znajdziesz tu
+          również wskazówki, jak ograniczyć działanie plików cookie, choć całkowite ich wyłączenie może wpłynąć
+          na funkcjonowanie niektórych elementów witryny.
+        </p>
+      </div>
+
+      <div class="policy__section">
+        <h3>2. W jaki sposób korzystamy z plików cookie?</h3>
+        <p>
+          Pliki cookie stosujemy w kilku celach opisanych poniżej. W wielu przypadkach ich dezaktywacja może
+          utrudnić korzystanie z serwisu lub spowodować, że część funkcji nie będzie działała poprawnie.
+          Jeśli nie masz pewności, czy dane cookie są potrzebne, zalecamy pozostawienie ich obsługi aktywnej.
+        </p>
+      </div>
+
+      <div class="policy__section">
+        <h3>3. Jak wyłączyć obsługę plików cookie?</h3>
+        <p>
+          Możesz wyłączyć pliki cookie w ustawieniach swojej przeglądarki — szczegółowe instrukcje znajdują się
+          zazwyczaj w sekcji Pomoc. Warto jednak pamiętać, że dezaktywacja cookie może wpłynąć nie tylko na działanie
+          naszej witryny, lecz także innych stron, z których korzystasz. W wielu przypadkach ogranicza to dostępne funkcje,
+          dlatego rekomendujemy ostrożność przy zmianie tych ustawień.
+        </p>
+      </div>
+
+      <div class="policy__section">
+        <h3>4. Rodzaje plików cookie używanych na naszej stronie</h3>
+        <p>
+          <strong>Pliki cookie dotyczące preferencji użytkownika:</strong><br>
+          Pozwalają zapamiętać indywidualne ustawienia — takie jak preferowany wygląd strony czy wybrane funkcje.
+          Dzięki nim serwis może dopasować się do Twoich wcześniejszych wyborów, co ułatwia i przyspiesza korzystanie
+          z witryny.
+        </p>
+      </div>
+
+      <div class="policy__section">
+        <h3>5. Pliki cookie podmiotów trzecich</h3>
+        <p>
+          W niektórych sytuacjach korzystamy również z plików cookie pochodzących od zewnętrznych dostawców.
+          Poniżej przedstawiamy najważniejsze narzędzia, które mogą być wykorzystywane na stronie.
+        </p>
+
+        <p>
+          <strong>Google Analytics:</strong><br>
+          Narzędzie to pomaga nam zrozumieć, w jaki sposób użytkownicy korzystają z witryny. Pliki cookie mogą
+          zbierać podstawowe informacje dotyczące czasu spędzonego na stronie, odwiedzanych sekcji czy interakcji
+          z poszczególnymi elementami. Dane te wykorzystujemy wyłącznie do ulepszania serwisu.
+          Szczegółowe informacje znajdują się w dokumentacji Google Analytics.
+        </p>
+
+        <p>
+          <strong>Google AdSense:</strong><br>
+          W ramach wyświetlanych reklam korzystamy m.in. z plików cookie DoubleClick, które pomagają dopasować reklamy
+          do użytkownika oraz ograniczać ich powtarzanie. Więcej informacji można znaleźć w dokumentacji prywatności
+          Google AdSense.
+        </p>
+      </div>
+
+      <div class="policy__section">
+        <h3>6. Dodatkowe informacje</h3>
+        <p>
+          Mamy nadzieję, że powyższe wyjaśnienia przybliżyły zasady działania plików cookie. Jeśli nie masz pewności,
+          czy ich wyłączenie nie wpłynie na funkcje, z których korzystasz, najlepiej pozostawić je włączone.
+        </p>
+
+        <p>
+          Szczegółowe informacje dotyczące działania plików cookie znajdziesz także w pełnej Polityce Plików Cookie.
+        </p>
+
+        <p>
+          W razie pytań możesz skontaktować się z nami pod adresem:<br>
+          <strong>E-mail: support@RestCas_com</strong>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer__top">
+
+      <div class="footer__col">
+        <h3 class="footer__title">RestCas</h3>
+        <p class="footer__text">
+          Restauracja i kasyno w Krakowie — spokojne miejsce, w którym dobre jedzenie łączy się z luźną, przyjemną formą spędzania czasu.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Nawigacja</h4>
+        <nav class="footer__nav">
+          <a href="index.html" class="footer__link">Strona Główna</a>
+          <a href="index.html#FAQ" class="footer__link">FAQ</a>
+          <a href="index.html#opinie" class="footer__link">Opinie</a>
+          <a href="index.html#contact" class="footer__link">Kontakt</a>
+        </nav>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Kontakt</h4>
+        <div class="footer__contacts">
+          <p>📍 Kraków, Polska</p>
+          <p>📞 +48 123 456 789</p>
+          <p>✉️ info@RestCas.com</p>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Informacja</h4>
+        <div class="footer__socials">
+          <a href="cookie.html" class="footer__social-link">Polityka plików cookie</a>
+          <a href="privacy.html" class="footer__social-link">Polityka Prywatności</a>
+          <a href="terms.html" class="footer__social-link">Regulamin</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__copy">© 2025 RestCas. Wszystkie prawa zastrzeżone.</div>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById("burgerBtn");
+  const mobileNav = document.getElementById("mobileNav");
+  const overlay = document.getElementById("mobileOverlay");
+  const closeBtn = document.getElementById("mobileClose");
+
+  closeBtn.addEventListener("click", toggleMenu);
+
+  function toggleMenu() {
+    burger.classList.toggle("active");
+    mobileNav.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  burger.addEventListener("click", toggleMenu);
+  overlay.addEventListener("click", toggleMenu);
+
+  document.querySelectorAll(".mobile-nav__link").forEach(link => {
+    link.addEventListener("click", toggleMenu);
+  });
+
+</script>
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner__text">
+    <strong>Ta strona używa plików cookie.</strong>
+    <p>
+      Pliki cookie pomagają nam w poprawnym działaniu witryny, zapisują podstawowe ustawienia
+      oraz pozwalają analizować anonimowe statystyki korzystania z serwisu.
+    </p>
+  </div>
+
+  <div class="cookie-banner__btns">
+    <button id="cookieDecline" class="cookie-btn cookie-btn--secondary">Odrzuć</button>
+    <button id="cookieAccept" class="cookie-btn cookie-btn--primary">Zaakceptuj</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>
